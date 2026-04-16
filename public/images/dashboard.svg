@@ -1,0 +1,198 @@
+<svg width="1200" height="700" viewBox="0 0 1200 700" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <style>text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }</style>
+  <filter id="card"><feDropShadow dx="0" dy="2" stdDeviation="6" flood-color="#1A1A2E" flood-opacity="0.07"/></filter>
+  <filter id="glow"><feDropShadow dx="0" dy="4" stdDeviation="10" flood-color="#1B5FA8" flood-opacity="0.15"/></filter>
+  <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#F0F5FB"/>
+    <stop offset="100%" stop-color="#E8EFF8"/>
+  </linearGradient>
+  <linearGradient id="blueGrad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#1B5FA8"/>
+    <stop offset="100%" stop-color="#2272CC"/>
+  </linearGradient>
+  <linearGradient id="orangeGrad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#E87B3E"/>
+    <stop offset="100%" stop-color="#F5933A"/>
+  </linearGradient>
+  <linearGradient id="greenGrad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#22C55E"/>
+    <stop offset="100%" stop-color="#16A34A"/>
+  </linearGradient>
+  <linearGradient id="barBlue" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#2272CC"/>
+    <stop offset="100%" stop-color="#1B5FA8" stop-opacity="0.7"/>
+  </linearGradient>
+  <linearGradient id="barOrange" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#F5933A"/>
+    <stop offset="100%" stop-color="#E87B3E" stop-opacity="0.7"/>
+  </linearGradient>
+</defs>
+
+<!-- Background -->
+<rect width="1200" height="700" fill="url(#bgGrad)"/>
+
+<!-- ====== KPI CARDS ROW ====== -->
+<!-- Card 1: Conformité BPF -->
+<rect x="24" y="24" width="270" height="120" rx="16" fill="white" filter="url(#card)"/>
+<rect x="24" y="24" width="270" height="4" rx="2" fill="url(#greenGrad)"/>
+<text x="52" y="72" fill="#94A3B8" font-size="16" font-weight="500">Conformité BPF</text>
+<text x="52" y="112" fill="#1A1A2E" font-size="44" font-weight="800">100<tspan font-size="28" dy="-6">%</tspan></text>
+<text x="52" y="134" fill="#22C55E" font-size="13" font-weight="500">31 / 31 dossiers ce mois</text>
+
+<!-- Card 2: Lots libérés -->
+<rect x="310" y="24" width="270" height="120" rx="16" fill="white" filter="url(#card)"/>
+<rect x="310" y="24" width="270" height="4" rx="2" fill="url(#blueGrad)"/>
+<text x="338" y="72" fill="#94A3B8" font-size="16" font-weight="500">Lots libérés ce mois</text>
+<text x="338" y="112" fill="#1A1A2E" font-size="44" font-weight="800">31</text>
+<text x="338" y="134" fill="#1B5FA8" font-size="13" font-weight="500">↑ +3 vs mois dernier</text>
+
+<!-- Card 3: OFs actifs -->
+<rect x="596" y="24" width="270" height="120" rx="16" fill="url(#blueGrad)" filter="url(#glow)"/>
+<text x="624" y="72" fill="rgba(255,255,255,0.75)" font-size="16" font-weight="500">OFs en production</text>
+<text x="624" y="112" fill="white" font-size="44" font-weight="800">8</text>
+<text x="624" y="134" fill="rgba(255,255,255,0.7)" font-size="13" font-weight="500">50 kg en cours · 3 lots livrés</text>
+
+<!-- Card 4: Stock -->
+<rect x="882" y="24" width="294" height="120" rx="16" fill="white" filter="url(#card)"/>
+<rect x="882" y="24" width="294" height="4" rx="2" fill="url(#orangeGrad)"/>
+<text x="910" y="72" fill="#94A3B8" font-size="16" font-weight="500">Stock matières OK</text>
+<text x="910" y="112" fill="#1A1A2E" font-size="44" font-weight="800">94<tspan font-size="28" dy="-6">%</tspan></text>
+<text x="910" y="134" fill="#E87B3E" font-size="13" font-weight="500">3 alertes réapprovisionnement</text>
+
+<!-- ====== MAIN CONTENT ====== -->
+
+<!-- LEFT: OFs actifs (x=24, w=540) -->
+<rect x="24" y="164" width="540" height="512" rx="16" fill="white" filter="url(#card)"/>
+
+<!-- Header -->
+<rect x="24" y="164" width="540" height="52" rx="16" fill="white"/>
+<rect x="24" y="200" width="540" height="16" fill="white"/>
+<rect x="24" y="215" width="540" height="1" fill="#EEF2F9"/>
+<text x="52" y="196" fill="#1A1A2E" font-size="17" font-weight="700">Ordres de fabrication actifs</text>
+<rect x="462" y="174" width="78" height="28" rx="14" fill="#EFF6FF"/>
+<text x="501" y="192" fill="#1B5FA8" font-size="13" font-weight="700" text-anchor="middle">8 OFs</text>
+
+<!-- OF Row 1 — EN COURS -->
+<rect x="40" y="226" width="508" height="92" rx="12" fill="#F8FAFC"/>
+<rect x="40" y="226" width="4" height="92" rx="2" fill="#1B5FA8"/>
+<text x="60" y="256" fill="#1A1A2E" font-size="16" font-weight="700">OF-2024-089</text>
+<text x="60" y="276" fill="#64748B" font-size="13">Crème Hydratante Intense · 50 kg</text>
+<!-- Progress bar -->
+<rect x="60" y="290" width="340" height="8" rx="4" fill="#E2E8F0"/>
+<rect x="60" y="290" width="170" height="8" rx="4" fill="url(#blueGrad)"/>
+<text x="408" y="298" fill="#1B5FA8" font-size="13" font-weight="700">50 %</text>
+<rect x="456" y="234" width="76" height="24" rx="12" fill="#DBEAFE"/>
+<text x="494" y="250" fill="#1D4ED8" font-size="12" font-weight="700" text-anchor="middle">EN COURS</text>
+
+<!-- OF Row 2 — EN COURS -->
+<rect x="40" y="328" width="508" height="92" rx="12" fill="#F8FAFC"/>
+<rect x="40" y="328" width="4" height="92" rx="2" fill="#E87B3E"/>
+<text x="60" y="358" fill="#1A1A2E" font-size="16" font-weight="700">OF-2024-088</text>
+<text x="60" y="378" fill="#64748B" font-size="13">Sérum Éclat Vitamine C · 20 kg</text>
+<rect x="60" y="392" width="340" height="8" rx="4" fill="#E2E8F0"/>
+<rect x="60" y="392" width="238" height="8" rx="4" fill="url(#orangeGrad)"/>
+<text x="408" y="400" fill="#E87B3E" font-size="13" font-weight="700">70 %</text>
+<rect x="456" y="336" width="76" height="24" rx="12" fill="#DBEAFE"/>
+<text x="494" y="352" fill="#1D4ED8" font-size="12" font-weight="700" text-anchor="middle">EN COURS</text>
+
+<!-- OF Row 3 — PLANIFIÉ -->
+<rect x="40" y="430" width="508" height="92" rx="12" fill="#F8FAFC"/>
+<rect x="40" y="430" width="4" height="92" rx="2" fill="#94A3B8"/>
+<text x="60" y="460" fill="#1A1A2E" font-size="16" font-weight="700">OF-2024-090</text>
+<text x="60" y="480" fill="#64748B" font-size="13">Huile Corps Amande Douce · 30 kg</text>
+<rect x="60" y="494" width="340" height="8" rx="4" fill="#E2E8F0"/>
+<rect x="60" y="494" width="34" height="8" rx="4" fill="#94A3B8"/>
+<text x="408" y="502" fill="#94A3B8" font-size="13" font-weight="700">10 %</text>
+<rect x="450" y="438" width="84" height="24" rx="12" fill="#F1F5F9"/>
+<text x="492" y="454" fill="#64748B" font-size="12" font-weight="700" text-anchor="middle">PLANIFIÉ</text>
+
+<!-- OF Row 4 — TERMINÉ -->
+<rect x="40" y="532" width="508" height="92" rx="12" fill="#F0FDF4"/>
+<rect x="40" y="532" width="4" height="92" rx="2" fill="#22C55E"/>
+<text x="60" y="562" fill="#1A1A2E" font-size="16" font-weight="700">OF-2024-087</text>
+<text x="60" y="582" fill="#64748B" font-size="13">Lait Corps Karité · 50 kg — Dossier complet</text>
+<rect x="60" y="596" width="340" height="8" rx="4" fill="#DCFCE7"/>
+<rect x="60" y="596" width="340" height="8" rx="4" fill="url(#greenGrad)"/>
+<text x="408" y="604" fill="#22C55E" font-size="13" font-weight="700">100 %</text>
+<rect x="448" y="540" width="88" height="24" rx="12" fill="#DCFCE7"/>
+<text x="492" y="556" fill="#15803D" font-size="12" font-weight="700" text-anchor="middle">TERMINÉ ✓</text>
+
+<!-- RIGHT: Chart + Stats (x=580, w=596) -->
+
+<!-- TOP RIGHT: Formules actives -->
+<rect x="580" y="164" width="290" height="148" rx="16" fill="white" filter="url(#card)"/>
+<rect x="580" y="164" width="290" height="4" rx="2" fill="url(#blueGrad)"/>
+<text x="608" y="208" fill="#94A3B8" font-size="15" font-weight="500">Formules actives</text>
+<text x="608" y="264" fill="#1A1A2E" font-size="56" font-weight="800">24</text>
+<text x="608" y="296" fill="#1B5FA8" font-size="13" font-weight="500">↑ +2 ce trimestre</text>
+
+<!-- TOP RIGHT: Valeur du stock -->
+<rect x="886" y="164" width="290" height="148" rx="16" fill="white" filter="url(#card)"/>
+<rect x="886" y="164" width="290" height="4" rx="2" fill="url(#orangeGrad)"/>
+<text x="914" y="208" fill="#94A3B8" font-size="15" font-weight="500">Valeur du stock</text>
+<text x="914" y="258" fill="#1A1A2E" font-size="40" font-weight="800">18 430 €</text>
+<text x="914" y="296" fill="#E87B3E" font-size="13" font-weight="500">↑ +1 240 € ce mois</text>
+
+<!-- BOTTOM RIGHT: Production volume chart -->
+<rect x="580" y="328" width="596" height="348" rx="16" fill="white" filter="url(#card)"/>
+<text x="608" y="364" fill="#1A1A2E" font-size="17" font-weight="700">Production mensuelle (kg)</text>
+<rect x="580" y="378" width="596" height="1" fill="#EEF2F9"/>
+
+<!-- Chart area -->
+<!-- Y axis labels -->
+<text x="596" y="424" fill="#CBD5E1" font-size="12" text-anchor="end">200</text>
+<text x="596" y="484" fill="#CBD5E1" font-size="12" text-anchor="end">150</text>
+<text x="596" y="544" fill="#CBD5E1" font-size="12" text-anchor="end">100</text>
+<text x="596" y="604" fill="#CBD5E1" font-size="12" text-anchor="end">50</text>
+
+<!-- Grid lines -->
+<line x1="604" y1="420" x2="1160" y2="420" stroke="#F1F5F9" stroke-width="1"/>
+<line x1="604" y1="480" x2="1160" y2="480" stroke="#F1F5F9" stroke-width="1"/>
+<line x1="604" y1="540" x2="1160" y2="540" stroke="#F1F5F9" stroke-width="1"/>
+<line x1="604" y1="600" x2="1160" y2="600" stroke="#F1F5F9" stroke-width="1"/>
+<line x1="604" y1="660" x2="1160" y2="660" stroke="#E8EDF5" stroke-width="1.5"/>
+
+<!-- Bars — 6 months, paired (blue=lots, orange=OFs terminés) -->
+<!-- Month labels: Oct Nov Dec Jan Fev Mar -->
+
+<!-- OCT: 120kg, 4 OFs -->
+<rect x="618" y="480" width="34" height="180" rx="5" fill="url(#barBlue)" opacity="0.8"/>
+<rect x="656" y="540" width="26" height="120" rx="4" fill="url(#barOrange)" opacity="0.7"/>
+<text x="651" y="675" fill="#94A3B8" font-size="12" text-anchor="middle">Oct</text>
+
+<!-- NOV: 145kg, 5 OFs -->
+<rect x="706" y="442" width="34" height="218" rx="5" fill="url(#barBlue)" opacity="0.8"/>
+<rect x="744" y="510" width="26" height="150" rx="4" fill="url(#barOrange)" opacity="0.7"/>
+<text x="739" y="675" fill="#94A3B8" font-size="12" text-anchor="middle">Nov</text>
+
+<!-- DEC: 90kg, 3 OFs -->
+<rect x="794" y="516" width="34" height="144" rx="5" fill="url(#barBlue)" opacity="0.8"/>
+<rect x="832" y="570" width="26" height="90" rx="4" fill="url(#barOrange)" opacity="0.7"/>
+<text x="827" y="675" fill="#94A3B8" font-size="12" text-anchor="middle">Déc</text>
+
+<!-- JAN: 160kg, 6 OFs -->
+<rect x="882" y="420" width="34" height="240" rx="5" fill="url(#barBlue)" opacity="0.9"/>
+<rect x="920" y="480" width="26" height="180" rx="4" fill="url(#barOrange)" opacity="0.8"/>
+<text x="915" y="675" fill="#94A3B8" font-size="12" text-anchor="middle">Jan</text>
+
+<!-- FEV: 130kg, 5 OFs -->
+<rect x="970" y="462" width="34" height="198" rx="5" fill="url(#barBlue)" opacity="0.85"/>
+<rect x="1008" y="522" width="26" height="138" rx="4" fill="url(#barOrange)" opacity="0.75"/>
+<text x="1003" y="675" fill="#94A3B8" font-size="12" text-anchor="middle">Fév</text>
+
+<!-- MAR: 185kg, 8 OFs — highlighted (current month) -->
+<rect x="1058" y="396" width="34" height="264" rx="5" fill="url(#blueGrad)"/>
+<rect x="1096" y="444" width="26" height="216" rx="4" fill="url(#orangeGrad)"/>
+<text x="1091" y="675" fill="#1B5FA8" font-size="12" font-weight="700" text-anchor="middle">Mar</text>
+<!-- Tooltip on last bar -->
+<rect x="1048" y="372" width="96" height="30" rx="8" fill="#1A1A2E"/>
+<text x="1096" y="391" fill="white" font-size="12" font-weight="700" text-anchor="middle">185 kg ↑</text>
+
+<!-- Legend -->
+<rect x="608" y="688" width="12" height="12" rx="3" fill="#1B5FA8"/>
+<text x="626" y="699" fill="#64748B" font-size="12">Matières consommées</text>
+<rect x="790" y="688" width="12" height="12" rx="3" fill="#E87B3E"/>
+<text x="808" y="699" fill="#64748B" font-size="12">OFs terminés</text>
+
+</svg>

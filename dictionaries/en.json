@@ -1,0 +1,189 @@
+{
+  "nav": {
+    "features": "Features",
+    "comparison": "Comparison",
+    "testimonials": "Testimonials",
+    "blog": "Blog",
+    "cta": "Request a demo"
+  },
+  "hero": {
+    "badge": "ERP for cosmetic laboratories",
+    "headline": "Cosmetic production management,\nwith simplicity and compliance.",
+    "subheadline": "Cosmetiqa centralizes your entire cosmetic production — formulation, manufacturing, traceability and inventory — in one tool that's simple to use from day one.",
+    "cta_primary": "Request a free demo",
+    "cta_secondary": "See how it works"
+  },
+  "pain": {
+    "title": "Do you recognize yourself?",
+    "items": [
+      {"title": "Constantly recalculating costs", "desc": "Every supplier change turns your calculations into a manual nightmare"},
+      {"title": "Lost traceability", "desc": "Impossible to find which batch was used in which production run"},
+      {"title": "Scattered documents", "desc": "Manufacturing sheets spread between Excel, paper and memory"},
+      {"title": "GMP audit anxiety", "desc": "Your files are incomplete and you dread inspections"},
+      {"title": "Underused ERP", "desc": "Your enterprise system exists, but production still runs on paper"},
+      {"title": "Theoretical stock ≠ reality", "desc": "System data rarely matches what is actually available"}
+    ]
+  },
+  "value": {
+    "badge": "The Cosmetiqa difference",
+    "title": "The simplicity of Excel,\nthe power of an ERP",
+    "desc": "A sector-specific solution, simple and quick to deploy. Cosmetiqa digitizes your entire production chain from A to Z: purchasing, production, quality, traceability, inventory and sales.",
+    "pillars": [
+      {"title": "Sector-specific", "desc": "Designed specifically for cosmetic laboratories"},
+      {"title": "Simple", "desc": "Up and running in a few days, without heavy training"},
+      {"title": "Fast", "desc": "Deployment in a few weeks, training included"}
+    ]
+  },
+  "features": {
+    "title": "What makes the difference",
+    "subtitle": "The features that truly matter for your lab",
+    "tier1": [
+      {"title": "Real material costs", "desc": "Calculation based on the actual purchase price of components, updated automatically"},
+      {"title": "Integrated protocols", "desc": "Formulas enriched with detailed and compliant manufacturing protocols"},
+      {"title": "GMP compliance", "desc": "Complete traceability compliant with Good Manufacturing Practices"}
+    ],
+    "tier2_title": "For labs that go further",
+    "tier2": [
+      {"title": "Packaging management", "desc": "Complete management of packaging and containers"},
+      {"title": "Alternative materials", "desc": "Alternative materials managed during production"},
+      {"title": "Multi-platform", "desc": "PC, tablet, phone — work wherever you are"},
+      {"title": "Batch selection", "desc": "Stock selection by batch during manufacturing"},
+      {"title": "Native integration", "desc": "Easy integration with your existing tools"}
+    ]
+  },
+  "how": {
+    "title": "From reception to finished product",
+    "subtitle": "A digital, guided, and compliant production flow",
+    "steps": [
+      {"label": "Purchasing & Reception", "title": "Reception and quality control", "desc": "Batch reception, release according to GMP criteria, quality controls at reception, cost tracking by supplier."},
+      {"label": "Production", "title": "GMP-guided production", "desc": "GMP-compliant production sheet, integrated protocols, guided weighing and steps, automatic material calculation."},
+      {"label": "Quality & Stock", "title": "Real-time traceability and stock", "desc": "Complete batch record from raw material to finished product. Real-time stock, multi-location, inventory management."}
+    ]
+  },
+  "comparison": {
+    "title": "Why not Excel or a generic ERP?",
+    "subtitle": "Built for cosmetic labs, not for large enterprises",
+    "criteria": "Criteria",
+    "cosmetiqa": "Cosmetiqa",
+    "excel": "Excel",
+    "erp": "Generic ERP",
+    "rows": [
+      {"criteria": "GMP batch traceability", "cosmetiqa": "✅ Fully automatic", "excel": "❌ Manual and time-consuming", "erp": "⚠️ Partial"},
+      {"criteria": "Cosmetics-specific", "cosmetiqa": "✅ Designed for the sector", "excel": "❌ Not specialized", "erp": "❌ Generic"},
+      {"criteria": "Fast deployment", "cosmetiqa": "✅ Within weeks", "excel": "✅ Immediate", "erp": "❌ Several months"},
+      {"criteria": "SME-accessible cost", "cosmetiqa": "✅ Flexible subscription", "excel": "✅ Free", "erp": "❌ Heavy investment"},
+      {"criteria": "GMP quality control", "cosmetiqa": "✅ Integrated and time-stamped", "excel": "❌ Manual", "erp": "⚠️ Complex"},
+      {"criteria": "Tool integration", "cosmetiqa": "✅ Native", "excel": "❌ No integration", "erp": "❌ Costly"}
+    ]
+  },
+  "testimonials": {
+    "title": "They trust us",
+    "subtitle": "Laboratories that have transformed their production",
+    "items": [
+      {"name": "Laboratoire Dumani", "type": "Cosmetic contract manufacturer", "quote": "Managing multiple batches per formula perfectly meets our contract manufacturing needs"},
+      {"name": "Organic Peps", "type": "Cosmetic laboratory", "quote": "Cosmetiqa helped us structure our raw material traceability"},
+      {"name": "Home Secrets", "type": "Soap production", "quote": "The integrated packaging management saves us considerable time"}
+    ]
+  },
+  "dayinlife": {
+    "title": "A day with Cosmetiqa",
+    "subtitle": "Discover how Cosmetiqa supports a lab manager in their daily work",
+    "steps": [
+      {"time": "8:00 AM", "title": "Raw material reception", "desc": "Marie receives a delivery. She registers the batch in 2 clicks, triggers the GMP quality control and releases materials for production — everything is tracked and time-stamped."},
+      {"time": "10:00 AM", "title": "Launching a manufacturing order", "desc": "She launches a MO for 50 kg of moisturizer. Cosmetiqa automatically calculates material requirements, checks available stock and generates the compliant production sheet."},
+      {"time": "2:00 PM", "title": "Real-time production monitoring", "desc": "The production team validates each step on a tablet. Marie sees the progress in real time from her office, without running to the workshop."},
+      {"time": "5:00 PM", "title": "Closing and batch record", "desc": "Production is complete. The full batch record — ingredients, batches used, controls, costs — is generated automatically. Ready for a GMP audit."}
+    ]
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "subtitle": "Everything you want to know before getting started",
+    "items": [
+      {"q": "Is it suitable for a lab with fewer than 10 people?", "a": "Absolutely. Cosmetiqa is designed primarily for small structures. The interface is simple, onboarding is fast, and you can start with the modules that are useful to you."},
+      {"q": "How long does deployment take?", "a": "Deployment typically takes 2 to 4 weeks, training included. No heavy IT project — we handle the setup with you."},
+      {"q": "Do I need an IT team?", "a": "No. Cosmetiqa is a cloud solution, no infrastructure to manage. Your team can focus on production."},
+      {"q": "Is it compatible with my existing ERP?", "a": "Yes. Cosmetiqa natively integrates common tools. If you have an existing ERP, we can assess the available connectors together."},
+      {"q": "Is GMP compliance really integrated?", "a": "Yes. Every production step is tracked, time-stamped and archived. Batch records are generated automatically, compliant with Good Manufacturing Practices."},
+      {"q": "What is the cost?", "a": "Cosmetiqa operates on a flexible monthly subscription, adapted to the size of your laboratory. Contact us for a personalized quote."},
+      {"q": "What happens if I change suppliers?", "a": "Material costs are automatically recalculated as soon as you update the purchase price. No more manual recalculations in Excel spreadsheets."},
+      {"q": "Is it accessible on mobile?", "a": "Yes. Cosmetiqa is multi-platform: PC, tablet and phone. Your team can enter data in the workshop from a tablet."}
+    ]
+  },
+  "about": {
+    "title": "AIME Solutions",
+    "subtitle": "30 years of industry & supply chain expertise",
+    "desc": "Publisher & integrator of sector-specific management solutions. Supply chain & industry expert for over 30 years. More than 300 SMEs worldwide trust the Tiqa ecosystem.",
+    "stats": [
+      {"value": "30+", "label": "years of expertise"},
+      {"value": "300+", "label": "SMEs worldwide"},
+      {"value": "3", "label": "sector-specific solutions"}
+    ]
+  },
+  "onboarding": {
+    "badge": "Fast onboarding",
+    "title": "Up and running in weeks,\nnot months",
+    "subtitle": "Cosmetiqa adapts to your lab — not the other way around. A simple, guided deployment with no IT team needed.",
+    "steps": [
+      {"number": "01", "title": "Audit & configuration", "desc": "We start from your existing organization. We configure Cosmetiqa based on your actual formulas, suppliers, and workflows."},
+      {"number": "02", "title": "Data migration", "desc": "Your existing items, formulas and suppliers are imported. No manual re-entry from scratch."},
+      {"number": "03", "title": "Team training", "desc": "Hands-on training in your real environment, included in the deployment. Your teams master the tool in days."},
+      {"number": "04", "title": "Go live & follow-up", "desc": "You go live with dedicated support during the first weeks. We won't leave you on your own."}
+    ],
+    "highlight": { "value": "2–4 weeks", "label": "average deployment time" }
+  },
+  "support": {
+    "badge": "Humans, not bots",
+    "title": "When you have a question,\na real person answers.",
+    "subtitle": "No chatbot, no ticket lost in the void. At AIME Solutions, your contact knows you, knows your lab, and is available when you need them.",
+    "items": [
+      {"icon": "headset", "title": "A real team, reachable", "desc": "By email, phone, or WhatsApp. You speak to an advisor who knows Cosmetiqa and your industry. Response within 24 business hours — often much faster."},
+      {"icon": "graduation", "title": "Tailored training, included", "desc": "We don't send you to watch video tutorials. We train your teams in your own environment, with your real formulas and actual data."},
+      {"icon": "shield", "title": "Ongoing GMP compliance support", "desc": "GMP compliance doesn't stop at go-live. Our experts stay available to help you keep your records up to date and prepare for audits with confidence."},
+      {"icon": "refresh", "title": "Included updates, no surprises", "desc": "The software evolves with industry needs and your feedback. No hidden updates, no extra costs — everything is included in your subscription."}
+    ],
+    "testimonial": { "quote": "What really convinced us was knowing we'd be talking to real people. We never felt abandoned after signing.", "author": "Production manager", "company": "Laboratoire Dumani" }
+  },
+  "blog": {
+    "title": "Resources for labs",
+    "subtitle": "Tips and best practices for cosmetic laboratories",
+    "cta": "View all articles"
+  },
+  "cta_final": {
+    "title": "Ready to transform your production?",
+    "subtitle": "Contact us for a personalized demonstration",
+    "form": {
+      "firstname": "First name",
+      "lastname": "Last name",
+      "email": "Professional email",
+      "phone": "Phone",
+      "company": "Laboratory name",
+      "message": "Your message (optional)",
+      "submit": "Request a demo",
+      "success": "Thank you! We will contact you within 24 hours.",
+      "sending": "Sending...",
+      "error": "An error occurred. Please try again or contact us directly."
+    },
+    "contact": {
+      "phone": "+33 7 67 90 68 88",
+      "email": "info@logistiqa.co",
+      "deploy": "Deployment within a few weeks",
+      "compliant": "GMP compliance support included"
+    }
+  },
+  "footer": {
+    "tagline": "Cosmetic production management, with simplicity and compliance.",
+    "links": {
+      "product": "Product",
+      "features": "Features",
+      "comparison": "Comparison",
+      "blog": "Blog",
+      "company": "Company",
+      "about": "About",
+      "contact": "Contact",
+      "legal": "Legal",
+      "privacy": "Privacy policy",
+      "terms": "Terms of service"
+    },
+    "copyright": "© 2026 AIME Solutions. All rights reserved."
+  }
+}

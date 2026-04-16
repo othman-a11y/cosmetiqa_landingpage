@@ -1,0 +1,189 @@
+{
+  "nav": {
+    "features": "Fonctionnalités",
+    "comparison": "Comparaison",
+    "testimonials": "Témoignages",
+    "blog": "Blog",
+    "cta": "Demander une démo"
+  },
+  "hero": {
+    "badge": "ERP cosmétique pour laboratoires",
+    "headline": "La gestion de production cosmétique,\nen toute simplicité et conformité.",
+    "subheadline": "Cosmetiqa centralise toute votre production cosmétique — formulation, fabrication, traçabilité et stock — dans un seul outil simple à prendre en main dès le premier jour.",
+    "cta_primary": "Demander une démo gratuite",
+    "cta_secondary": "Voir comment ça marche"
+  },
+  "pain": {
+    "title": "Vous reconnaissez-vous ?",
+    "items": [
+      {"title": "Coûts en perpétuel recalcul", "desc": "Chaque changement de fournisseur transforme vos calculs en cauchemar manuel"},
+      {"title": "Traçabilité perdue", "desc": "Impossible de retrouver quel lot a servi dans quelle production"},
+      {"title": "Documents éparpillés", "desc": "Fiches de fabrication dispersées entre Excel, papier et mémoires"},
+      {"title": "Angoisse des contrôles BPF", "desc": "Vos dossiers sont incomplets et vous redoutez les audits"},
+      {"title": "ERP sous-utilisé", "desc": "Votre système d'entreprise existe, mais la production reste sur papier"},
+      {"title": "Stock théorique ≠ réalité", "desc": "Les données système correspondent rarement à ce qui est réellement disponible"}
+    ]
+  },
+  "value": {
+    "badge": "La différence Cosmetiqa",
+    "title": "La simplicité d'Excel,\nla puissance d'un ERP",
+    "desc": "Une solution sectorielle, simple et déployable rapidement. Cosmetiqa digitalise votre chaîne de production de A à Z : achats, production, qualité, traçabilité, stock et ventes.",
+    "pillars": [
+      {"title": "Sectoriel", "desc": "Conçu spécifiquement pour les laboratoires cosmétiques"},
+      {"title": "Simple", "desc": "Prise en main en quelques jours, sans formation lourde"},
+      {"title": "Rapide", "desc": "Déploiement en quelques semaines, formation incluse"}
+    ]
+  },
+  "features": {
+    "title": "Ce qui fait la différence",
+    "subtitle": "Les fonctionnalités qui comptent vraiment pour votre labo",
+    "tier1": [
+      {"title": "Coûts matière réels", "desc": "Calcul basé sur le prix d'achat réel des composants, mis à jour automatiquement"},
+      {"title": "Protocoles intégrés", "desc": "Formules enrichies avec protocoles de fabrication détaillés et conformes"},
+      {"title": "Conformité BPF", "desc": "Traçabilité complète conforme Bonnes Pratiques de Fabrication"}
+    ],
+    "tier2_title": "Pour les labos qui vont plus loin",
+    "tier2": [
+      {"title": "Gestion des emballages", "desc": "Gestion complète des emballages et du packaging"},
+      {"title": "Matières alternatives", "desc": "Matières alternatives gérées lors de la production"},
+      {"title": "Multi-plateformes", "desc": "PC, tablette, téléphone — travaillez où vous êtes"},
+      {"title": "Sélection par lot", "desc": "Sélection du stock par lot lors de la fabrication"},
+      {"title": "Intégration native", "desc": "Intégration facile avec vos outils existants"}
+    ]
+  },
+  "how": {
+    "title": "De la réception au produit fini",
+    "subtitle": "Un flux de production digital, guidé et conforme",
+    "steps": [
+      {"label": "Achats & Réceptions", "title": "Réception et contrôle qualité", "desc": "Réception par lot, libération selon critères BPF, contrôles qualité à la réception, suivi des coûts par fournisseur."},
+      {"label": "Production", "title": "Production guidée BPF", "desc": "Fiche de production conforme BPF, protocoles intégrés, pesées et étapes guidées, calcul automatique des matières."},
+      {"label": "Qualité & Stock", "title": "Traçabilité et stock en temps réel", "desc": "Dossier de lot complet de la matière première au produit fini. Stock temps réel, multi-emplacement, inventaires."}
+    ]
+  },
+  "comparison": {
+    "title": "Pourquoi pas Excel ou un ERP générique ?",
+    "subtitle": "Conçu pour les labos cosmétiques, pas pour les grandes entreprises",
+    "criteria": "Critère",
+    "cosmetiqa": "Cosmetiqa",
+    "excel": "Excel",
+    "erp": "ERP générique",
+    "rows": [
+      {"criteria": "Traçabilité lots BPF", "cosmetiqa": "✅ Automatique complète", "excel": "❌ Manuelle et chronophage", "erp": "⚠️ Partielle"},
+      {"criteria": "Dédié cosmétiques", "cosmetiqa": "✅ Conçu pour le secteur", "excel": "❌ Non spécialisé", "erp": "❌ Générique"},
+      {"criteria": "Déploiement rapide", "cosmetiqa": "✅ En quelques semaines", "excel": "✅ Immédiat", "erp": "❌ Plusieurs mois"},
+      {"criteria": "Coût accessible PME", "cosmetiqa": "✅ Abonnement flexible", "excel": "✅ Gratuit", "erp": "❌ Investissement lourd"},
+      {"criteria": "Contrôle qualité BPF", "cosmetiqa": "✅ Intégré et horodaté", "excel": "❌ Manuel", "erp": "⚠️ Complexe"},
+      {"criteria": "Intégration outils", "cosmetiqa": "✅ Native", "excel": "❌ Pas d'intégration", "erp": "❌ Coûteuse"}
+    ]
+  },
+  "testimonials": {
+    "title": "Ils nous font confiance",
+    "subtitle": "Des laboratoires qui ont transformé leur production",
+    "items": [
+      {"name": "Laboratoire Dumani", "type": "Sous-traitant cosmétique", "quote": "La gestion des lots multiples par formule correspond parfaitement à nos besoins de sous-traitance"},
+      {"name": "Organic Peps", "type": "Laboratoire cosmétique", "quote": "Cosmetiqa nous a permis de structurer notre traçabilité matière première"},
+      {"name": "Home Secrets", "type": "Production de savon", "quote": "La gestion des emballages intégrée nous fait gagner un temps considérable"}
+    ]
+  },
+  "dayinlife": {
+    "title": "Un jour avec Cosmetiqa",
+    "subtitle": "Découvrez comment Cosmetiqa accompagne un responsable de labo au quotidien",
+    "steps": [
+      {"time": "08h00", "title": "Réception des matières premières", "desc": "Marie reçoit une livraison. Elle enregistre le lot en 2 clics, déclenche le contrôle qualité BPF et libère les matières pour la production — tout est tracé et horodaté."},
+      {"time": "10h00", "title": "Lancement d'un ordre de fabrication", "desc": "Elle lance un OF pour 50 kg de crème hydratante. Cosmetiqa calcule automatiquement les besoins matières, vérifie le stock disponible et génère la fiche de production conforme."},
+      {"time": "14h00", "title": "Suivi de production en temps réel", "desc": "L'équipe de production valide chaque étape sur tablette. Marie voit l'avancement en temps réel depuis son bureau, sans courir en atelier."},
+      {"time": "17h00", "title": "Clôture et dossier de lot", "desc": "La production est terminée. Le dossier de lot complet — ingrédients, lots utilisés, contrôles, coûts — est généré automatiquement. Prêt pour un audit BPF."}
+    ]
+  },
+  "faq": {
+    "title": "Questions fréquentes",
+    "subtitle": "Tout ce que vous voulez savoir avant de vous lancer",
+    "items": [
+      {"q": "Est-ce adapté à un labo de moins de 10 personnes ?", "a": "Absolument. Cosmetiqa est conçu en priorité pour les petites structures. L'interface est simple, la prise en main rapide, et vous pouvez démarrer avec les modules qui vous sont utiles."},
+      {"q": "Combien de temps pour le déploiement ?", "a": "Le déploiement prend généralement 2 à 4 semaines, formation incluse. Pas de projet IT lourd — nous nous occupons de la mise en place avec vous."},
+      {"q": "Faut-il une équipe IT ?", "a": "Non. Cosmetiqa est une solution cloud, aucune infrastructure à gérer. Votre équipe peut se concentrer sur la production."},
+      {"q": "Est-ce compatible avec mon ERP existant ?", "a": "Oui. Cosmetiqa intègre nativement les outils courants. Si vous avez un ERP existant, nous pouvons évaluer ensemble les connecteurs disponibles."},
+      {"q": "La conformité BPF est-elle vraiment intégrée ?", "a": "Oui. Chaque étape de production est tracée, horodatée et archivée. Les dossiers de lot sont générés automatiquement, conformes aux Bonnes Pratiques de Fabrication."},
+      {"q": "Quel est le coût ?", "a": "Cosmetiqa fonctionne sur abonnement mensuel flexible, adapté à la taille de votre laboratoire. Contactez-nous pour un devis personnalisé."},
+      {"q": "Que se passe-t-il si je change de fournisseur ?", "a": "Les coûts matière sont recalculés automatiquement dès que vous mettez à jour le prix d'achat. Plus de recalculs manuels dans des tableaux Excel."},
+      {"q": "Est-ce accessible sur mobile ?", "a": "Oui. Cosmetiqa est multi-plateformes : PC, tablette et téléphone. Votre équipe peut saisir les données en atelier depuis une tablette."}
+    ]
+  },
+  "about": {
+    "title": "AIME Solutions",
+    "subtitle": "30 ans d'expertise industrie & supply chain",
+    "desc": "Éditeur & intégrateur de solutions de gestion sectorielle. Expert supply chain & industrie depuis plus de 30 ans. Plus de 300 PME dans le monde font confiance à l'écosystème Tiqa.",
+    "stats": [
+      {"value": "30+", "label": "ans d'expertise"},
+      {"value": "300+", "label": "PME dans le monde"},
+      {"value": "3", "label": "solutions sectorielles"}
+    ]
+  },
+  "onboarding": {
+    "badge": "Mise en route rapide",
+    "title": "Opérationnel en quelques semaines,\npas en plusieurs mois",
+    "subtitle": "Cosmetiqa s'adapte à votre labo — pas l'inverse. Un déploiement simple, guidé, et sans équipe IT.",
+    "steps": [
+      {"number": "01", "title": "Audit & configuration", "desc": "On part de votre organisation existante. Nous configurons Cosmetiqa selon vos formules, vos fournisseurs et vos workflows réels."},
+      {"number": "02", "title": "Migration des données", "desc": "Vos articles, formules et fournisseurs existants sont importés. Pas de saisie manuelle depuis zéro."},
+      {"number": "03", "title": "Formation de vos équipes", "desc": "Formation pratique sur votre environnement réel, incluse dans le déploiement. Vos équipes maîtrisent l'outil en quelques jours."},
+      {"number": "04", "title": "Go live & suivi", "desc": "Vous démarrez en production avec un accompagnement dédié les premières semaines. Pas question de vous laisser seul."}
+    ],
+    "highlight": { "value": "2–4 semaines", "label": "délai de déploiement moyen" }
+  },
+  "support": {
+    "badge": "Des humains, pas des bots",
+    "title": "Quand vous avez une question,\nune vraie personne vous répond.",
+    "subtitle": "Pas de chatbot, pas de ticket qui disparaît dans le vide. Chez AIME Solutions, votre interlocuteur vous connaît, connaît votre labo, et est disponible quand vous en avez besoin.",
+    "items": [
+      {"icon": "headset", "title": "Une vraie équipe, joignable", "desc": "Par email, par téléphone, ou par WhatsApp. Vous parlez à un conseiller qui connaît Cosmetiqa et votre secteur. Réponse sous 24h ouvrées, souvent bien moins."},
+      {"icon": "graduation", "title": "Formation sur mesure, incluse", "desc": "On ne vous envoie pas regarder des tutoriels vidéo. On forme vos équipes sur votre propre environnement, avec vos vraies formules et vos données réelles."},
+      {"icon": "shield", "title": "Accompagnement BPF dans la durée", "desc": "La conformité BPF ne s'arrête pas au démarrage. Nos experts restent disponibles pour vous aider à maintenir vos dossiers à jour et préparer vos audits sereinement."},
+      {"icon": "refresh", "title": "Évolutions incluses, sans surprise", "desc": "Le logiciel évolue avec les besoins du secteur et vos retours. Aucune mise à jour cachée, aucun coût supplémentaire — tout est inclus dans votre abonnement."}
+    ],
+    "testimonial": { "quote": "Ce qui nous a vraiment convaincus, c'est de savoir qu'on allait parler à de vraies personnes. On n'a jamais eu l'impression d'être livrés à nous-mêmes après la signature.", "author": "Responsable production", "company": "Laboratoire Dumani" }
+  },
+  "blog": {
+    "title": "Ressources pour les labos",
+    "subtitle": "Conseils et bonnes pratiques pour les laboratoires cosmétiques",
+    "cta": "Voir tous les articles"
+  },
+  "cta_final": {
+    "title": "Prêt à transformer votre production ?",
+    "subtitle": "Contactez-nous pour une démonstration personnalisée",
+    "form": {
+      "firstname": "Prénom",
+      "lastname": "Nom",
+      "email": "Email professionnel",
+      "phone": "Téléphone",
+      "company": "Nom du laboratoire",
+      "message": "Votre message (optionnel)",
+      "submit": "Demander une démo",
+      "success": "Merci ! Nous vous contacterons sous 24h.",
+      "sending": "Envoi en cours...",
+      "error": "Une erreur est survenue. Veuillez réessayer ou nous contacter directement."
+    },
+    "contact": {
+      "phone": "+33 7 67 90 68 88",
+      "email": "info@logistiqa.co",
+      "deploy": "Déploiement en quelques semaines",
+      "compliant": "Accompagnement conformité BPF inclus"
+    }
+  },
+  "footer": {
+    "tagline": "La gestion de production cosmétique, en toute simplicité et conformité.",
+    "links": {
+      "product": "Produit",
+      "features": "Fonctionnalités",
+      "comparison": "Comparaison",
+      "blog": "Blog",
+      "company": "Entreprise",
+      "about": "À propos",
+      "contact": "Contact",
+      "legal": "Légal",
+      "privacy": "Politique de confidentialité",
+      "terms": "Mentions légales"
+    },
+    "copyright": "© 2026 AIME Solutions. Tous droits réservés."
+  }
+}
