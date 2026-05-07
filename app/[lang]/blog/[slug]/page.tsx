@@ -5,6 +5,40 @@ import { hasLocale } from '../../dictionaries'
 
 const siteUrl = 'https://cosmetiqa.app'
 
+const articleDates: Record<string, string> = {
+  'conformite-bpf-cosmetiques': '2026-03-15',
+  'digitaliser-production-cosmetique': '2026-03-02',
+  'calcul-cout-formule-cosmetique': '2026-02-18',
+  'tracabilite-matieres-premieres': '2026-02-05',
+  'gestion-stock-labo-cosmetique': '2026-01-22',
+  'audit-bpf-preparation': '2026-01-10',
+  'gmp-compliance-cosmetics': '2026-03-15',
+  'digitizing-cosmetic-production': '2026-03-02',
+  'calculating-cosmetic-formula-cost': '2026-02-18',
+  'raw-material-traceability': '2026-02-05',
+  'cosmetic-lab-inventory-management': '2026-01-22',
+  'gmp-audit-preparation': '2026-01-10',
+}
+
+const articlesList = {
+  fr: [
+    { slug: 'conformite-bpf-cosmetiques', category: 'Conformité', title: 'BPF cosmétiques : ce que votre dossier de lot doit contenir', date: '15 mars 2026', readTime: '8 min' },
+    { slug: 'digitaliser-production-cosmetique', category: 'Production', title: 'Comment digitaliser sa production cosmétique en 4 semaines', date: '2 mars 2026', readTime: '6 min' },
+    { slug: 'calcul-cout-formule-cosmetique', category: 'Gestion', title: 'Calculer le vrai coût de revient d\'une formule cosmétique', date: '18 février 2026', readTime: '10 min' },
+    { slug: 'tracabilite-matieres-premieres', category: 'Traçabilité', title: 'Traçabilité des matières premières : enjeux et solutions', date: '5 février 2026', readTime: '7 min' },
+    { slug: 'gestion-stock-labo-cosmetique', category: 'Stock', title: 'Gestion de stock pour laboratoire cosmétique : éviter les ruptures et les surcoûts', date: '22 janvier 2026', readTime: '9 min' },
+    { slug: 'audit-bpf-preparation', category: 'Conformité', title: 'Se préparer à un audit BPF : checklist complète', date: '10 janvier 2026', readTime: '12 min' },
+  ],
+  en: [
+    { slug: 'gmp-compliance-cosmetics', category: 'Compliance', title: 'GMP cosmetics: what your batch record must contain', date: 'March 15, 2026', readTime: '8 min' },
+    { slug: 'digitizing-cosmetic-production', category: 'Production', title: 'How to digitize your cosmetic production in 4 weeks', date: 'March 2, 2026', readTime: '6 min' },
+    { slug: 'calculating-cosmetic-formula-cost', category: 'Management', title: 'Calculating the true cost of a cosmetic formula', date: 'February 18, 2026', readTime: '10 min' },
+    { slug: 'raw-material-traceability', category: 'Traceability', title: 'Raw material traceability: challenges and solutions', date: 'February 5, 2026', readTime: '7 min' },
+    { slug: 'cosmetic-lab-inventory-management', category: 'Inventory', title: 'Inventory management for cosmetic laboratory: avoiding shortages and excess costs', date: 'January 22, 2026', readTime: '9 min' },
+    { slug: 'gmp-audit-preparation', category: 'Compliance', title: 'Preparing for a GMP audit: complete checklist', date: 'January 10, 2026', readTime: '12 min' },
+  ],
+}
+
 type ArticleSection = { heading: string; content: string }
 
 type Article = {
@@ -533,8 +567,48 @@ export default async function BlogArticlePage({
 
   const isFr = lang === 'fr'
 
+  const canonical = lang === 'fr'
+    ? `${siteUrl}/fr/blog/${slug}`
+    : `${siteUrl}/en/blog/${slug}`
+
+  const articleSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: article.title,
+    description: article.intro.slice(0, 160),
+    datePublished: articleDates[slug] ?? '',
+    dateModified: articleDates[slug] ?? '',
+    url: canonical,
+    author: {
+      '@type': 'Organization',
+      name: 'AIME Solutions',
+      url: siteUrl,
+    },
+    publisher: {
+      '@type': 'Organization',
+      name: 'AIME Solutions',
+      url: siteUrl,
+      logo: {
+        '@type': 'ImageObject',
+        url: `${siteUrl}/images/logo.png`,
+      },
+    },
+    mainEntityOfPage: {
+      '@type': 'WebPage',
+      '@id': canonical,
+    },
+  }
+
+  const relatedArticles = (articlesList[lang as keyof typeof articlesList] ?? articlesList.fr)
+    .filter((a) => a.slug !== slug)
+    .slice(0, 3)
+
   return (
     <div className="min-h-screen bg-white pt-16">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
+      />
       {/* Article header */}
       <div className="bg-gradient-to-br from-[#1B5FA8] to-[#1552A0] text-white py-16">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -581,6 +655,47 @@ export default async function BlogArticlePage({
             </div>
           ))}
         </div>
+
+        {/* Author bio */}
+        <div className="mt-16 flex items-start gap-4 p-6 bg-[#F8F9FA] rounded-2xl border border-gray-100">
+          <div className="w-12 h-12 bg-[#1B5FA8] rounded-full flex items-center justify-center flex-shrink-0">
+            <span className="text-white font-bold text-lg">A</span>
+          </div>
+          <div>
+            <p className="font-semibold text-[#1A1A2E]">AIME Solutions</p>
+            <p className="text-sm text-gray-500 mt-1">
+              {isFr
+                ? 'Éditeur de Cosmetiqa, le logiciel de gestion de production pour laboratoires cosmétiques. Spécialisé dans la traçabilité BPF et la digitalisation des process qualité.'
+                : 'Publisher of Cosmetiqa, the production management software for cosmetic laboratories. Specialized in GMP traceability and quality process digitalization.'}
+            </p>
+          </div>
+        </div>
+
+        {/* Related articles */}
+        {relatedArticles.length > 0 && (
+          <div className="mt-16">
+            <h2 className="text-2xl font-bold text-[#1A1A2E] mb-8">
+              {isFr ? 'Articles liés' : 'Related articles'}
+            </h2>
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              {relatedArticles.map((related) => (
+                <Link
+                  key={related.slug}
+                  href={`/${lang}/blog/${related.slug}`}
+                  className="group p-4 bg-[#F8F9FA] rounded-xl border border-gray-100 hover:border-[#1B5FA8]/30 hover:bg-white transition-all duration-200 flex flex-col gap-2"
+                >
+                  <span className={`text-xs font-semibold px-2.5 py-1 rounded-full w-fit ${categoryColors[related.category] ?? 'bg-gray-100 text-gray-600'}`}>
+                    {related.category}
+                  </span>
+                  <p className="font-semibold text-[#1A1A2E] text-sm leading-snug group-hover:text-[#1B5FA8] transition-colors">
+                    {related.title}
+                  </p>
+                  <span className="text-xs text-gray-400">{related.readTime}</span>
+                </Link>
+              ))}
+            </div>
+          </div>
+        )}
 
         {/* CTA */}
         <div className="mt-16 bg-gradient-to-br from-[#1B5FA8] to-[#1552A0] text-white rounded-3xl p-8 text-center">

@@ -1,9 +1,46 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { Resend } from 'resend'
+import { google } from 'googleapis'
 
-const resend = new Resend(process.env.RESEND_API_KEY)
+async function appendToSheet(data: {
+  firstname: string
+  lastname?: string
+  email: string
+  phone?: string
+  company: string
+  message?: string
+}) {
+  const auth = new google.auth.GoogleAuth({
+    credentials: {
+      client_email: process.env.GOOGLE_SERVICE_ACCOUNT_EMAIL,
+      private_key: process.env.GOOGLE_PRIVATE_KEY?.replace(/\\n/g, '\n'),
+    },
+    scopes: ['https://www.googleapis.com/auth/spreadsheets'],
+  })
+
+  const sheets = google.sheets({ version: 'v4', auth })
+  const date = new Date().toLocaleString('fr-FR', { timeZone: 'Europe/Paris' })
+
+  await sheets.spreadsheets.values.append({
+    spreadsheetId: process.env.GOOGLE_SHEET_ID,
+    range: 'Contacts!A:G',
+    valueInputOption: 'USER_ENTERED',
+    requestBody: {
+      values: [[
+        date,
+        data.firstname,
+        data.lastname ?? '',
+        data.email,
+        data.phone ?? '',
+        data.company,
+        data.message ?? '',
+      ]],
+    },
+  })
+}
 
 export async function POST(request: NextRequest) {
+  const resend = new Resend(process.env.RESEND_API_KEY)
   try {
     const body = await request.json()
     const { firstname, lastname, email, phone, company, message } = body
@@ -12,7 +49,8 @@ export async function POST(request: NextRequest) {
       return NextResponse.json({ success: false, error: 'Missing required fields' }, { status: 400 })
     }
 
-    await resend.emails.send({
+    await Promise.all([
+      resend.emails.send({
       from: 'Cosmetiqa <contact@logistiqa.co>',
       to: process.env.CONTACT_EMAIL ?? 'info@logistiqa.co',
       cc: ['othman@logistiqa.co', 'nassiba@logistiqa.co'],
@@ -38,7 +76,9 @@ export async function POST(request: NextRequest) {
           </div>
         </div>
       `,
-    })
+      }),
+      appendToSheet({ firstname, lastname, email, phone, company, message }),
+    ])
 
     return NextResponse.json({ success: true })
   } catch (error) {

@@ -55,7 +55,7 @@ export async function generateMetadata({
       type: 'website',
       images: [
         {
-          url: `${siteUrl}/images/og-image.svg`,
+          url: `${siteUrl}/images/og-image.png`,
           width: 1200,
           height: 630,
           alt: 'Cosmetiqa — ERP cosmétique pour laboratoires',
@@ -66,7 +66,7 @@ export async function generateMetadata({
       card: 'summary_large_image',
       title: meta.title,
       description: meta.description,
-      images: [`${siteUrl}/images/og-image.svg`],
+      images: [`${siteUrl}/images/og-image.png`],
     },
     robots: {
       index: true,
@@ -78,6 +78,35 @@ export async function generateMetadata({
 
 export async function generateStaticParams() {
   return [{ lang: 'fr' }, { lang: 'en' }]
+}
+
+const organizationSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: 'AIME Solutions',
+  url: siteUrl,
+  logo: `${siteUrl}/images/logo.png`,
+  sameAs: ['https://www.linkedin.com/company/cosmetiqa'],
+}
+
+const softwareSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: 'Cosmetiqa',
+  applicationCategory: 'BusinessApplication',
+  operatingSystem: 'Web',
+  url: siteUrl,
+  description: 'ERP cosmétique pour laboratoires — formulation, fabrication, traçabilité BPF et gestion des stocks dans un seul outil.',
+  offers: {
+    '@type': 'Offer',
+    priceCurrency: 'EUR',
+    price: '0',
+    description: 'Sur devis — abonnement mensuel flexible',
+  },
+  creator: {
+    '@type': 'Organization',
+    name: 'AIME Solutions',
+  },
 }
 
 export default async function LangLayout({
@@ -92,6 +121,16 @@ export default async function LangLayout({
   const dict = await getDictionary(lang)
   return (
     <html lang={lang} className={inter.className}>
+      <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareSchema) }}
+        />
+      </head>
       <body className="bg-white text-[#1A1A2E] antialiased">
         <Navbar dict={dict.nav} lang={lang} />
         <main>{children}</main>
